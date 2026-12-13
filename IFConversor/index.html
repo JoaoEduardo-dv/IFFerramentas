@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0891a7">
+    <meta name="description" content="IFConversor - Conversor de unidades de medida.">
+    <title>IFConversor | IFFerramentas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/Gemini_Generated_Image_c9safpc9safpc9sa.png" type="image/x-icon" id="icone">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <a href="../central/index.html" class="back-link">
+            <span class="back-icon">←</span>
+            <span>IFFerramentas</span>
+        </a>
+
+        <div class="brand">
+            <div class="brand-icon">↔</div>
+            <div>
+                <h1>IFConversor</h1>
+                <p>Conversor de unidades</p>
+            </div>
+        </div>
+
+        <div class="topbar-tag">
+            <span class="status-dot"></span>
+            Ferramenta gratuita
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="intro">
+            <span class="eyebrow">MATEMÁTICA E CIÊNCIAS</span>
+            <h2>Converter ficou <span>mais fácil.</span></h2>
+            <p>Transforme unidades de medida de diferentes grandezas em poucos segundos, de forma simples e prática.</p>
+        </section>
+
+        <section class="converter-section">
+
+            <div class="converter-header">
+                <div>
+                    <span class="eyebrow">CONVERSOR DE UNIDADES</span>
+                    <h3>Faça sua conversão</h3>
+                </div>
+                <span class="converter-icon">↔</span>
+            </div>
+
+            <div class="category-area">
+                <label for="categorySelect">Categoria de conversão</label>
+                <select id="categorySelect">
+                    <option value="length">Comprimento</option>
+                    <option value="mass">Massa</option>
+                    <option value="temperature">Temperatura</option>
+                    <option value="volume">Volume</option>
+                    <option value="area">Área</option>
+                    <option value="time">Tempo</option>
+                    <option value="speed">Velocidade</option>
+                    <option value="data">Dados digitais</option>
+                </select>
+            </div>
+
+            <div class="conversion-grid">
+
+                <div class="unit-box">
+                    <label for="fromValue">Valor de origem</label>
+                    <input
+                        type="text"
+                        inputmode="decimal"
+                        id="fromValue"
+                        placeholder="Digite um valor"
+                        value="1"
+                        autocomplete="off"
+                    >
+
+                    <label for="fromUnit">Converter de</label>
+                    <select id="fromUnit"></select>
+                </div>
+
+                <button class="swap-button" id="swapButton" type="button" aria-label="Inverter unidades">
+                    ⇄
+                </button>
+
+                <div class="unit-box">
+                    <label for="toValue">Resultado</label>
+                    <div class="result-input" id="toValue">1</div>
+
+                    <label for="toUnit">Converter para</label>
+                    <select id="toUnit"></select>
+                </div>
+
+            </div>
+
+            <div class="conversion-actions">
+                <button class="convert-button" id="convertButton" type="button">
+                    Converter agora <span>→</span>
+                </button>
+
+                <button class="clear-button" id="clearButton" type="button">
+                    Limpar
+                </button>
+            </div>
+
+            <div class="result-description" id="resultDescription" aria-live="polite">
+                1 metro equivale a 1 metro.
+            </div>
+
+            <div class="copy-area">
+                <button class="copy-button" id="copyButton" type="button">
+                    <span>▢</span> Copiar resultado
+                </button>
+                <span id="copyFeedback" aria-live="polite"></span>
+            </div>
+
+        </section>
+
+        <section class="quick-section">
+            <div class="section-heading">
+                <span class="eyebrow">ACESSO RÁPIDO</span>
+                <h3>Categorias disponíveis</h3>
+                <p>Escolha uma categoria para começar uma conversão.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card active" data-category="length">
+                    <span class="category-icon">↔</span>
+                    <strong>Comprimento</strong>
+                    <small>Metros, quilômetros...</small>
+                </button>
+
+                <button class="category-card" data-category="mass">
+                    <span class="category-icon">⚖</span>
+                    <strong>Massa</strong>
+                    <small>Quilos, gramas...</small>
+                </button>
+
+                <button class="category-card" data-category="temperature">
+                    <span class="category-icon">°</span>
+                    <strong>Temperatura</strong>
+                    <small>Celsius, Fahrenheit...</small>
+                </button>
+
+                <button class="category-card" data-category="volume">
+                    <span class="category-icon">◉</span>
+                    <strong>Volume</strong>
+                    <small>Litros, mililitros...</small>
+                </button>
+
+                <button class="category-card" data-category="area">
+                    <span class="category-icon">▧</span>
+                    <strong>Área</strong>
+                    <small>m², km², hectares...</small>
+                </button>
+
+                <button class="category-card" data-category="time">
+                    <span class="category-icon">◷</span>
+                    <strong>Tempo</strong>
+                    <small>Horas, minutos...</small>
+                </button>
+
+                <button class="category-card" data-category="speed">
+                    <span class="category-icon">➤</span>
+                    <strong>Velocidade</strong>
+                    <small>km/h, m/s...</small>
+                </button>
+
+                <button class="category-card" data-category="data">
+                    <span class="category-icon">▤</span>
+                    <strong>Dados digitais</strong>
+                    <small>Bytes, megabytes...</small>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="examples-section">
+            <div class="section-heading">
+                <span class="eyebrow">EXEMPLOS</span>
+                <h3>Conversões do cotidiano</h3>
+                <p>Algumas conversões comuns para você experimentar.</p>
+            </div>
+
+            <div class="examples-grid">
+                <button class="example-card"
+                    data-category="length"
+                    data-value="5"
+                    data-from="km"
+                    data-to="m">
+                    <span>Comprimento</span>
+                    <strong>5 km → metros</strong>
+                </button>
+
+                <button class="example-card"
+                    data-category="mass"
+                    data-value="2"
+                    data-from="kg"
+                    data-to="g">
+                    <span>Massa</span>
+                    <strong>2 kg → gramas</strong>
+                </button>
+
+                <button class="example-card"
+                    data-category="temperature"
+                    data-value="25"
+                    data-from="C"
+                    data-to="F">
+                    <span>Temperatura</span>
+                    <strong>25 °C → Fahrenheit</strong>
+                </button>
+
+                <button class="example-card"
+                    data-category="time"
+                    data-value="3"
+                    data-from="h"
+                    data-to="min">
+                    <span>Tempo</span>
+                    <strong>3 horas → minutos</strong>
+                </button>
+            </div>
+        </section>
+
+        <div class="notice">
+            <span class="notice-icon">i</span>
+            <p>As conversões são realizadas diretamente no navegador. Não é necessário criar uma conta ou enviar informações para um servidor.</p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>IFConversor · Uma ferramenta do <strong>IFFerramentas</strong></p>
+        <span>Desenvolvido para auxiliar seus estudos.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

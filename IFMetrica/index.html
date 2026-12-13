@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#172554">
+
+    <title>IFMétrica | Calculadora de Notas</title>
+
+    <!-- Ícone da aba do navegador -->
+    <link rel="shortcut icon" href="../img/Gemini_Generated_Image_c9safpc9safpc9sa.png" type="image/x-icon" id="icone">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+
+            <a href="../central/index.html" class="back-link">
+                ← Voltar às ferramentas
+            </a>
+
+            <a href="#" class="brand">
+                <div class="brand-icon">
+                    <svg viewBox="0 0 100 100" role="img" aria-label="Logo IFMétrica">
+                        <path d="M50 12 91 34 50 56 9 34Z" fill="#60A5FA"/>
+                        <path d="M25 48v25q25 19 50 0V48L50 62Z" fill="#fff"/>
+                        <path d="M91 34v28" stroke="#FBBF24" stroke-width="4"/>
+                        <circle cx="91" cy="64" r="4" fill="#FBBF24"/>
+                    </svg>
+                </div>
+
+                <div class="brand-text">
+                    <span>IF<span class="brand-highlight">Métrica</span></span>
+                    <small>Seu desempenho em números.</small>
+                </div>
+            </a>
+
+            <span class="header-label">CALCULADORA ACADÊMICA</span>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="hero-tag">✦ SUA VIDA ACADÊMICA MAIS SIMPLES</span>
+
+            <h1>Descubra sua situação <span>acadêmica.</span></h1>
+
+            <p>
+                Calcule suas médias, descubra quanto precisa tirar
+                nos próximos bimestres e acompanhe seu desempenho.
+            </p>
+        </section>
+
+        <section class="calculator">
+
+            <div class="section-heading">
+                <div>
+                    <span class="step-label">ETAPA 01</span>
+                    <h2>Escolha o tipo de disciplina</h2>
+                    <p>Como funciona a avaliação da sua disciplina?</p>
+                </div>
+            </div>
+
+            <div class="type-options">
+
+                <button class="type-card active" data-type="semestral">
+                    <span class="type-icon">📘</span>
+                    <span class="type-name">Semestral</span>
+                    <span class="type-description">2 bimestres</span>
+                    <span class="type-check">✓</span>
+                </button>
+
+                <button class="type-card" data-type="anual">
+                    <span class="type-icon">📚</span>
+                    <span class="type-name">Anual</span>
+                    <span class="type-description">4 bimestres</span>
+                    <span class="type-check">✓</span>
+                </button>
+
+            </div>
+
+            <div class="notice">
+                <span class="notice-icon">ⓘ</span>
+                <div>
+                    <strong>Antes de começar</strong>
+                    <p>
+                        Informe suas notas em números inteiros, de 0 a 100.
+                        O cálculo considera os pesos específicos de cada bimestre.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SEMESTRAL -->
+            <section id="semestralSection" class="grade-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="step-label">ETAPA 02</span>
+                        <h2>Como está sua situação?</h2>
+                        <p>Escolha uma das opções abaixo.</p>
+                    </div>
+                </div>
+
+                <div class="radio-options">
+                    <label class="radio-card">
+                        <input type="radio" name="semMode" value="one" checked>
+                        <span class="radio-custom"></span>
+                        <span>
+                            <strong>Tenho apenas a primeira nota</strong>
+                            <small>Quero descobrir quanto preciso no segundo bimestre.</small>
+                        </span>
+                    </label>
+
+                    <label class="radio-card">
+                        <input type="radio" name="semMode" value="two">
+                        <span class="radio-custom"></span>
+                        <span>
+                            <strong>Já tenho as duas notas</strong>
+                            <small>Quero calcular minha média semestral.</small>
+                        </span>
+                    </label>
+                </div>
+
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label for="sem1">Nota do 1º bimestre</label>
+                        <input type="number" id="sem1" min="0" max="100" step="1" placeholder="Ex.: 70">
+                        <small>Peso 2</small>
+                    </div>
+
+                    <div class="input-group" id="sem2Group">
+                        <label for="sem2">Nota do 2º bimestre</label>
+                        <input type="number" id="sem2" min="0" max="100" step="1" placeholder="Ex.: 80">
+                        <small>Peso 3</small>
+                    </div>
+                </div>
+
+                <button class="calculate-button" id="calculateSem">
+                    Calcular minha situação <span>→</span>
+                </button>
+
+            </section>
+
+            <!-- ANUAL -->
+            <section id="anualSection" class="grade-section hidden">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="step-label">ETAPA 02</span>
+                        <h2>Como está sua situação?</h2>
+                        <p>Escolha uma das opções abaixo.</p>
+                    </div>
+                </div>
+
+                <div class="radio-options">
+                    <label class="radio-card">
+                        <input type="radio" name="annualMode" value="three" checked>
+                        <span class="radio-custom"></span>
+                        <span>
+                            <strong>Estou no terceiro bimestre</strong>
+                            <small>Quero saber quanto preciso tirar no quarto.</small>
+                        </span>
+                    </label>
+
+                    <label class="radio-card">
+                        <input type="radio" name="annualMode" value="four">
+                        <span class="radio-custom"></span>
+                        <span>
+                            <strong>Já concluí os quatro bimestres</strong>
+                            <small>Quero calcular minha média anual.</small>
+                        </span>
+                    </label>
+                </div>
+
+                <div class="input-grid">
+
+                    <div class="input-group">
+                        <label for="annual1">Nota do 1º bimestre</label>
+                        <input type="number" id="annual1" min="0" max="100" step="1" placeholder="Ex.: 70">
+                        <small>Peso 2</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="annual2">Nota do 2º bimestre</label>
+                        <input type="number" id="annual2" min="0" max="100" step="1" placeholder="Ex.: 65">
+                        <small>Peso 2</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="annual3">Nota do 3º bimestre</label>
+                        <input type="number" id="annual3" min="0" max="100" step="1" placeholder="Ex.: 80">
+                        <small>Peso 3</small>
+                    </div>
+
+                    <div class="input-group hidden" id="annual4Group">
+                        <label for="annual4">Nota do 4º bimestre</label>
+                        <input type="number" id="annual4" min="0" max="100" step="1" placeholder="Ex.: 75">
+                        <small>Peso 3</small>
+                    </div>
+
+                </div>
+
+                <button class="calculate-button" id="calculateAnnual">
+                    Calcular minha situação <span>→</span>
+                </button>
+
+            </section>
+
+            <!-- RESULTADO -->
+            <section id="resultSection" class="result-section hidden" aria-live="polite">
+
+                <div class="result-top">
+                    <span class="step-label">SEU RESULTADO</span>
+                    <button id="closeResult" class="close-result" aria-label="Fechar resultado">✕</button>
+                </div>
+
+                <div id="resultContent"></div>
+
+                <button class="reset-button" id="resetButton">
+                    ↻ Fazer novo cálculo
+                </button>
+
+            </section>
+
+        </section>
+
+        <section class="how-it-works">
+
+            <div class="section-heading">
+                <div>
+                    <span class="step-label">ENTENDA OS CÁLCULOS</span>
+                    <h2>Como sua média é calculada?</h2>
+                    <p>O IFMétrica utiliza as fórmulas de média ponderada.</p>
+                </div>
+            </div>
+
+            <div class="formula-grid">
+
+                <article class="formula-card">
+                    <div class="formula-icon">📘</div>
+                    <h3>Disciplina semestral</h3>
+                    <p>Primeiro bimestre com peso 2 e segundo com peso 3.</p>
+                    <div class="formula">((N1 × 2) + (N2 × 3)) ÷ 5</div>
+                </article>
+
+                <article class="formula-card">
+                    <div class="formula-icon">📚</div>
+                    <h3>Disciplina anual</h3>
+                    <p>Dois primeiros bimestres com peso 2 e os dois últimos com peso 3.</p>
+                    <div class="formula">((N1 × 2) + (N2 × 2) + (N3 × 3) + (N4 × 3)) ÷ 10</div>
+                </article>
+
+            </div>
+
+            <div class="passing-rule">
+                <span class="passing-icon">✓</span>
+                <div>
+                    <strong>Critério de aprovação</strong>
+                    <p>Média igual ou superior a 60: aprovado. Média abaixo de 60: prova final.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">IF<span>Métrica</span></div>
+        <p>Uma maneira mais simples de acompanhar suas notas.</p>
+        <small>Ferramenta independente para fins educacionais.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

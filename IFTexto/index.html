@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFTexto | Ferramentas de texto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="../img/Gemini_Generated_Image_c9safpc9safpc9sa.png" type="image/x-icon" id="icone">
+</head>
+<body>
+
+<header>
+    <a href="../central/index.html" class="back">← Ferramentas</a>
+    <a href="#" class="brand"><span>IF</span> Texto</a>
+    <span class="header-label">FERRAMENTAS DE TEXTO</span>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <span class="eyebrow">ANÁLISE E EDIÇÃO DE TEXTOS</span>
+        <h1>Trabalhe seus textos <span>com facilidade.</span></h1>
+        <p>Analise, transforme e organize seus textos em poucos segundos.</p>
+    </section>
+
+    <section class="editor-card">
+        <div class="editor-heading">
+            <div>
+                <h2>Seu texto</h2>
+                <p>Digite ou cole o conteúdo que deseja analisar.</p>
+            </div>
+            <button id="clearButton" class="clear">Limpar texto</button>
+        </div>
+
+        <textarea id="textInput"
+            placeholder="Digite ou cole seu texto aqui..."></textarea>
+
+        <div class="editor-footer">
+            <span id="status">Aguardando texto...</span>
+            <button id="copyButton">Copiar texto</button>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>PALAVRAS</span>
+            <strong id="words">0</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>CARACTERES</span>
+            <strong id="characters">0</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>SEM ESPAÇOS</span>
+            <strong id="noSpaces">0</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>PARÁGRAFOS</span>
+            <strong id="paragraphs">0</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>LINHAS</span>
+            <strong id="lines">0</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>TEMPO DE LEITURA</span>
+            <strong id="readingTime">0 min</strong>
+        </div>
+    </section>
+
+    <section class="tools-card">
+        <div class="section-heading">
+            <h2>Ferramentas de edição</h2>
+            <p>Escolha uma operação para transformar seu texto.</p>
+        </div>
+
+        <div class="actions">
+            <button data-action="upper">MAIÚSCULAS</button>
+            <button data-action="lower">minúsculas</button>
+            <button data-action="capitalize">Primeira letra</button>
+            <button data-action="clean">Remover espaços extras</button>
+            <button data-action="lines">Organizar linhas</button>
+            <button data-action="reverse">Inverter linhas</button>
+        </div>
+
+        <div class="result-heading">
+            <h3>Resultado da transformação</h3>
+            <button id="copyResult">Copiar resultado</button>
+        </div>
+
+        <textarea id="result" readonly
+            placeholder="O resultado aparecerá aqui..."></textarea>
+    </section>
+
+</main>
+
+<footer>
+    <strong>IFTexto</strong>
+    <span>Mais praticidade na produção dos seus textos.</span>
+</footer>
+
+</body>
+</html>

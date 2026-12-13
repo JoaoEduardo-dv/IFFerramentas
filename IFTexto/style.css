@@ -1,0 +1,285 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #d34b86;
+    --background: #faf7f9;
+    --text: #302530;
+    --muted: #897b87;
+    --border: #eee5eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+button, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+header {
+    height: 72px;
+    padding: 0 8%;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.back {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.brand span {
+    padding: 9px;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+    font-size: 13px;
+}
+
+.header-label, .eyebrow {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    margin: 12px 0;
+}
+
+.intro h1 span {
+    color: var(--primary);
+}
+
+.intro p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.editor-card, .tools-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 23px;
+}
+
+.editor-heading, .editor-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editor-heading h2, .section-heading h2 {
+    font-size: 17px;
+}
+
+.editor-heading p, .section-heading p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.clear {
+    border: none;
+    background: #f8eff4;
+    color: var(--primary);
+    border-radius: 7px;
+    padding: 9px 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#textInput, #result {
+    display: block;
+    width: 100%;
+    height: 240px;
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline-color: var(--primary);
+    resize: vertical;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.editor-footer {
+    margin-top: 13px;
+}
+
+.editor-footer span {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+#copyButton, #copyResult {
+    border: none;
+    background: #f8eff4;
+    color: var(--primary);
+    padding: 10px 14px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin: 18px 0;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 19px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.stat-card strong {
+    color: var(--primary);
+    font-size: 26px;
+    font-variant-numeric: tabular-nums;
+}
+
+.tools-card {
+    margin-top: 18px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.actions button {
+    min-height: 45px;
+    background: #fcf5f9;
+    border: 1px solid #f0dce7;
+    color: var(--primary);
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.actions button:hover {
+    background: #f6e8f0;
+}
+
+.result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 27px;
+}
+
+.result-heading h3 {
+    font-size: 14px;
+}
+
+#result {
+    height: 150px;
+    background: #fcfafb;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 27px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+footer strong {
+    font-size: 14px;
+    color: var(--text);
+}
+
+@media(max-width: 650px) {
+    header {
+        padding: 0 5%;
+    }
+
+    .header-label {
+        display: none;
+    }
+
+    .container {
+        padding: 40px 15px;
+    }
+
+    .intro h1 {
+        font-size: 30px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .result-heading {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+}

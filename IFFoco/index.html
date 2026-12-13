@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Temporizador Pomodoro para organizar seus estudos.">
+    <title>IFFoco | Temporizador de estudos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="../img/Gemini_Generated_Image_c9safpc9safpc9sa.png" type="image/x-icon" id="icone">
+</head>
+<body>
+
+<header class="header">
+    <a href="../central/index.html" class="back-link">
+        ← Voltar às ferramentas
+    </a>
+
+    <div class="brand">
+        <span class="brand-icon">IF</span>
+        <span>IFFoco</span>
+    </div>
+
+    <span class="header-label">PRODUTIVIDADE</span>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <span class="eyebrow">ORGANIZE SEU TEMPO</span>
+        <h1>Encontre seu <span>foco.</span></h1>
+        <p>
+            Concentre-se em uma atividade por vez e aproveite
+            melhor seus momentos de estudo.
+        </p>
+    </section>
+
+    <section class="timer-card">
+
+        <div class="modes">
+            <button class="mode active" data-mode="focus">
+                Foco
+            </button>
+
+            <button class="mode" data-mode="short">
+                Pausa curta
+            </button>
+
+            <button class="mode" data-mode="long">
+                Pausa longa
+            </button>
+        </div>
+
+        <div class="timer-area">
+            <div class="progress-ring">
+                <svg viewBox="0 0 250 250">
+                    <circle class="ring-bg"
+                        cx="125" cy="125" r="110"></circle>
+
+                    <circle class="ring-progress"
+                        cx="125" cy="125" r="110"
+                        id="progressCircle"></circle>
+                </svg>
+
+                <div class="timer-content">
+                    <span id="timerLabel">TEMPO DE FOCO</span>
+                    <strong id="timer">25:00</strong>
+                    <small id="timerStatus">Pronto para começar?</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="timer-controls">
+            <button id="resetButton" class="secondary-button">
+                Reiniciar
+            </button>
+
+            <button id="startButton" class="primary-button">
+                Iniciar foco
+            </button>
+        </div>
+
+        <div class="session-info">
+            <div>
+                <span class="info-icon">◷</span>
+                <span>Ciclos concluídos</span>
+                <strong id="cycles">0</strong>
+            </div>
+
+            <div>
+                <span class="info-icon">◎</span>
+                <span>Tempo de foco</span>
+                <strong id="focusTime">0 min</strong>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="settings-card">
+        <div class="settings-heading">
+            <div>
+                <h2>Personalize seu tempo</h2>
+                <p>Defina a duração de cada etapa.</p>
+            </div>
+            <span>⚙</span>
+        </div>
+
+        <div class="settings-grid">
+            <label>
+                <span>Foco</span>
+                <div class="number-input">
+                    <input type="number" id="focusDuration"
+                        value="25" min="1" max="180">
+                    <small>min</small>
+                </div>
+            </label>
+
+            <label>
+                <span>Pausa curta</span>
+                <div class="number-input">
+                    <input type="number" id="shortDuration"
+                        value="5" min="1" max="60">
+                    <small>min</small>
+                </div>
+            </label>
+
+            <label>
+                <span>Pausa longa</span>
+                <div class="number-input">
+                    <input type="number" id="longDuration"
+                        value="15" min="1" max="90">
+                    <small>min</small>
+                </div>
+            </label>
+        </div>
+
+        <button id="saveSettings" class="save-button">
+            Aplicar configurações
+        </button>
+    </section>
+
+    <section class="tip">
+        <span>💡</span>
+        <div>
+            <strong>Uma dica para seus estudos</strong>
+            <p>
+                Durante o período de foco, evite distrações.
+                Aproveite as pausas para descansar e recuperar
+                sua concentração.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <strong>IFFoco</strong>
+    <span>Pequenos períodos de concentração fazem a diferença.</span>
+</footer>
+
+</body>
+</html>

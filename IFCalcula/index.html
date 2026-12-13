@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563a6">
+    <meta name="description" content="IFCalcula - Calculadora científica para estudantes.">
+    <title>IFCalcula | IFFerramentas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/Gemini_Generated_Image_c9safpc9safpc9sa.png" type="image/x-icon" id="icone">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="../central/index.html" class="back-link" aria-label="Voltar ao IFFerramentas">
+            <span class="back-icon">←</span>
+            <span>IFFerramentas</span>
+        </a>
+
+        <div class="brand">
+            <div class="brand-icon">ƒ</div>
+            <div>
+                <h1>IFCalcula</h1>
+                <p>Calculadora científica</p>
+            </div>
+        </div>
+
+        <div class="topbar-tag">
+            <span class="status-dot"></span>
+            Ferramenta gratuita
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="intro">
+            <span class="eyebrow">MATEMÁTICA E CIÊNCIAS</span>
+            <h2>Seus cálculos, <span>simplificados.</span></h2>
+            <p>Uma calculadora científica para ajudar você a resolver operações matemáticas de forma rápida e prática.</p>
+        </section>
+
+        <section class="calculator-section">
+            <div class="calculator">
+
+                <div class="calculator-header">
+                    <div>
+                        <span class="calculator-label">CALCULADORA</span>
+                        <h3>Calculadora científica</h3>
+                    </div>
+
+                    <button class="angle-button" id="angleMode" type="button">
+                        DEG
+                    </button>
+                </div>
+
+                <div class="display">
+                    <div class="display-label">EXPRESSÃO</div>
+                    <input
+                        type="text"
+                        id="expression"
+                        placeholder="Digite uma operação..."
+                        autocomplete="off"
+                        spellcheck="false"
+                        aria-label="Expressão matemática"
+                    >
+                    <div class="display-divider"></div>
+                    <div class="result-area">
+                        <span>RESULTADO</span>
+                        <strong id="result">0</strong>
+                    </div>
+                </div>
+
+                <div class="keypad">
+
+                    <button class="key function" data-insert="sin(">sin</button>
+                    <button class="key function" data-insert="cos(">cos</button>
+                    <button class="key function" data-insert="tan(">tan</button>
+                    <button class="key function" data-insert="sqrt(">√</button>
+                    <button class="key function" data-insert="^2">x²</button>
+
+                    <button class="key function" data-insert="asin(">sin⁻¹</button>
+                    <button class="key function" data-insert="acos(">cos⁻¹</button>
+                    <button class="key function" data-insert="atan(">tan⁻¹</button>
+                    <button class="key function" data-insert="^">xʸ</button>
+                    <button class="key function" data-insert="!">x!</button>
+
+                    <button class="key function" data-insert="log(">log</button>
+                    <button class="key function" data-insert="ln(">ln</button>
+                    <button class="key function" data-insert="(">(</button>
+                    <button class="key function" data-insert=")">)</button>
+                    <button class="key function" data-insert="%">%</button>
+
+                    <button class="key function" data-insert="π">π</button>
+                    <button class="key function" data-insert="e">e</button>
+                    <button class="key function" data-insert="sqrt(">√x</button>
+                    <button class="key function" data-insert="1/(">1/x</button>
+                    <button class="key function" data-insert="÷">÷</button>
+
+                    <button class="key number" data-insert="7">7</button>
+                    <button class="key number" data-insert="8">8</button>
+                    <button class="key number" data-insert="9">9</button>
+                    <button class="key operator" data-insert="×">×</button>
+                    <button class="key operator" data-action="backspace">⌫</button>
+
+                    <button class="key number" data-insert="4">4</button>
+                    <button class="key number" data-insert="5">5</button>
+                    <button class="key number" data-insert="6">6</button>
+                    <button class="key operator" data-insert="-">−</button>
+                    <button class="key operator" data-action="clear">C</button>
+
+                    <button class="key number" data-insert="1">1</button>
+                    <button class="key number" data-insert="2">2</button>
+                    <button class="key number" data-insert="3">3</button>
+                    <button class="key operator" data-insert="+">+</button>
+                    <button class="key operator" data-insert="Ans">Ans</button>
+
+                    <button class="key number zero" data-insert="0">0</button>
+                    <button class="key number" data-insert=".">.</button>
+                    <button class="key operator" data-insert="±">±</button>
+                    <button class="key equals" data-action="calculate">=</button>
+
+                </div>
+
+                <div class="calculator-footer">
+                    <span>IFCalcula</span>
+                    <span>Precisão para seus estudos.</span>
+                </div>
+            </div>
+
+            <aside class="side-panel">
+                <div class="info-card">
+                    <div class="info-icon">⌁</div>
+                    <h3>Operações básicas</h3>
+                    <p>Realize adição, subtração, multiplicação, divisão e porcentagem.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">√</div>
+                    <h3>Funções científicas</h3>
+                    <p>Utilize raízes, potências, logaritmos e funções trigonométricas.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">π</div>
+                    <h3>Constantes matemáticas</h3>
+                    <p>Acesse as constantes π e e para facilitar seus cálculos.</p>
+                </div>
+
+                <div class="help-card">
+                    <h3>Como utilizar?</h3>
+                    <p>Selecione os números e operadores desejados. Depois, pressione o botão de igual para visualizar o resultado.</p>
+                    <p class="help-tip">Dica: você também pode digitar a expressão diretamente pelo teclado.</p>
+                </div>
+            </aside>
+        </section>
+
+        <section class="examples-section">
+            <div class="section-heading">
+                <span class="eyebrow">PARA COMEÇAR</span>
+                <h3>Exemplos de operações</h3>
+                <p>Selecione um exemplo para enviá-lo à calculadora.</p>
+            </div>
+
+            <div class="examples-grid">
+                <button class="example-card" data-example="(25 + 15) × 2">
+                    <span>Operação básica</span>
+                    <strong>(25 + 15) × 2</strong>
+                </button>
+                <button class="example-card" data-example="sqrt(144)">
+                    <span>Raiz quadrada</span>
+                    <strong>√144</strong>
+                </button>
+                <button class="example-card" data-example="2^5">
+                    <span>Potenciação</span>
+                    <strong>2⁵</strong>
+                </button>
+                <button class="example-card" data-example="sin(30)">
+                    <span>Trigonometria (DEG)</span>
+                    <strong>sen(30°)</strong>
+                </button>
+            </div>
+        </section>
+
+        <div class="notice">
+            <span class="notice-icon">i</span>
+            <p>Os cálculos são realizados diretamente no seu navegador. Nenhuma conta ou cadastro é necessário.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>IFCalcula · Uma ferramenta do <strong>IFFerramentas</strong></p>
+        <span>Desenvolvido para auxiliar seus estudos.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

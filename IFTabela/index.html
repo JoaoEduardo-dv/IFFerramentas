@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0891a7">
+    <meta name="description" content="IFTabela - Tabela periódica interativa para estudantes.">
+    <title>IFTabela | IFFerramentas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/Gemini_Generated_Image_c9safpc9safpc9sa.png" type="image/x-icon" id="icone">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <a href="../central/index.html" class="back-link">
+            <span class="back-icon">←</span>
+            <span>IFFerramentas</span>
+        </a>
+
+        <div class="brand">
+            <div class="brand-icon">T</div>
+            <div>
+                <h1>IFTabela</h1>
+                <p>Tabela periódica interativa</p>
+            </div>
+        </div>
+
+        <div class="topbar-tag">
+            <span class="status-dot"></span>
+            118 elementos
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="intro">
+            <span class="eyebrow">QUÍMICA E CIÊNCIAS</span>
+            <h2>Explore os elementos <span>químicos.</span></h2>
+            <p>Consulte informações, pesquise elementos e descubra as características da tabela periódica de maneira simples e interativa.</p>
+        </section>
+
+        <section class="search-section">
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Pesquise por nome, símbolo ou número atômico..."
+                    autocomplete="off"
+                >
+                <button id="clearSearch" type="button" aria-label="Limpar pesquisa">×</button>
+            </div>
+
+            <div class="filter-row">
+                <label for="categoryFilter">Filtrar por categoria:</label>
+                <select id="categoryFilter">
+                    <option value="all">Todas as categorias</option>
+                    <option value="alkali">Metais alcalinos</option>
+                    <option value="alkaline">Metais alcalino-terrosos</option>
+                    <option value="transition">Metais de transição</option>
+                    <option value="post-transition">Metais pós-transição</option>
+                    <option value="metalloid">Semimetais</option>
+                    <option value="nonmetal">Outros ametais</option>
+                    <option value="halogen">Halogênios</option>
+                    <option value="noble">Gases nobres</option>
+                    <option value="lanthanide">Lantanídeos</option>
+                    <option value="actinide">Actinídeos</option>
+                    <option value="unknown">Propriedades desconhecidas</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="legend-section">
+            <div class="legend-heading">
+                <h3>Categorias dos elementos</h3>
+                <span id="elementCount">118 elementos</span>
+            </div>
+
+            <div class="legend" id="legend">
+                <span><i class="legend-color alkali"></i>Metais alcalinos</span>
+                <span><i class="legend-color alkaline"></i>Alcalino-terrosos</span>
+                <span><i class="legend-color transition"></i>Metais de transição</span>
+                <span><i class="legend-color post-transition"></i>Metais pós-transição</span>
+                <span><i class="legend-color metalloid"></i>Semimetais</span>
+                <span><i class="legend-color nonmetal"></i>Outros ametais</span>
+                <span><i class="legend-color halogen"></i>Halogênios</span>
+                <span><i class="legend-color noble"></i>Gases nobres</span>
+                <span><i class="legend-color lanthanide"></i>Lantanídeos</span>
+                <span><i class="legend-color actinide"></i>Actinídeos</span>
+                <span><i class="legend-color unknown"></i>Propriedades desconhecidas</span>
+            </div>
+        </section>
+
+        <section class="periodic-section">
+            <div class="table-heading">
+                <div>
+                    <span class="eyebrow">VISÃO GERAL</span>
+                    <h3>Tabela periódica</h3>
+                </div>
+                <span class="table-instruction">Clique em um elemento para ver os detalhes.</span>
+            </div>
+
+            <div class="table-scroll">
+                <div class="periodic-grid" id="periodicTable">
+                    <!-- Elementos criados pelo JavaScript -->
+                </div>
+            </div>
+
+            <div class="series-labels">
+                <span>Lantanídeos</span>
+                <span>Actinídeos</span>
+            </div>
+
+            <p class="table-note">
+                * Os lantanídeos e actinídeos são apresentados em linhas separadas para facilitar a visualização.
+            </p>
+        </section>
+
+        <section class="details-section" id="detailsSection">
+            <div class="details-empty" id="detailsEmpty">
+                <div class="empty-icon">⚛</div>
+                <h3>Selecione um elemento</h3>
+                <p>Clique em qualquer elemento da tabela para consultar suas informações.</p>
+            </div>
+
+            <div class="element-details" id="elementDetails" hidden>
+                <div class="detail-main">
+                    <div class="big-element" id="detailElement">
+                        <span id="detailNumber">1</span>
+                        <strong id="detailSymbol">H</strong>
+                        <span id="detailName">Hidrogênio</span>
+                    </div>
+
+                    <div class="detail-title">
+                        <span class="eyebrow">INFORMAÇÕES DO ELEMENTO</span>
+                        <h3 id="detailTitle">Hidrogênio</h3>
+                        <p id="detailCategory">Não metal</p>
+                    </div>
+                </div>
+
+                <div class="detail-data">
+                    <div class="data-card">
+                        <span>Número atômico</span>
+                        <strong id="detailAtomic">1</strong>
+                    </div>
+
+                    <div class="data-card">
+                        <span>Massa atômica</span>
+                        <strong id="detailMass">1,008</strong>
+                    </div>
+
+                    <div class="data-card">
+                        <span>Grupo</span>
+                        <strong id="detailGroup">1</strong>
+                    </div>
+
+                    <div class="data-card">
+                        <span>Período</span>
+                        <strong id="detailPeriod">1</strong>
+                    </div>
+
+                    <div class="data-card">
+                        <span>Bloco</span>
+                        <strong id="detailBlock">s</strong>
+                    </div>
+
+                    <div class="data-card">
+                        <span>Classificação</span>
+                        <strong id="detailType">Ametal</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-info">
+            <div class="quick-icon">i</div>
+            <div>
+                <h3>Você sabia?</h3>
+                <p>A tabela periódica organiza os elementos químicos de acordo com seus números atômicos e propriedades. Essa organização permite identificar padrões e semelhanças entre os elementos.</p>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h3>Como utilizar a tabela?</h3>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <span>01</span>
+                    <h4>Pesquise</h4>
+                    <p>Digite o nome, símbolo ou número atômico de um elemento.</p>
+                </div>
+
+                <div class="about-card">
+                    <span>02</span>
+                    <h4>Filtre</h4>
+                    <p>Selecione uma categoria para visualizar elementos semelhantes.</p>
+                </div>
+
+                <div class="about-card">
+                    <span>03</span>
+                    <h4>Explore</h4>
+                    <p>Clique em um elemento para consultar seus principais dados.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="notice">
+            <span class="notice-icon">i</span>
+            <p>As informações são apresentadas para fins educacionais. Massas atômicas podem aparecer arredondadas e elementos muito instáveis podem ter valores entre colchetes.</p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>IFTabela · Uma ferramenta do <strong>IFFerramentas</strong></p>
+        <span>Desenvolvido para auxiliar seus estudos.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
